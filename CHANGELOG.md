@@ -47,6 +47,7 @@ what you see first, with the technical details after. Based on VLC `4.0.0-dev`, 
 
 ### Fixed
 
+- **Saved logins stay in the file keystore on Linux and macOS when a line is damaged:** one unreadable line no longer deletes the file or drops the logins after it; the damaged line is passed over and the rest are kept.
 - **About shows its version line again on Windows** ("Version … · based on VLC …"): it was empty since 0.9.8.
 - **The step shown for a run of jumps is kept within the media it is pressed in:** when the first press came right
   as a media opened, before the player knew its time, the next one could show "+20 s" with 10 seconds left, or
