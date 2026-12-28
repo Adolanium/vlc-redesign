@@ -47,6 +47,7 @@ what you see first, with the technical details after. Based on VLC `4.0.0-dev`, 
 
 ### Fixed
 
+- **Folder, playlist and extension names are shown as plain text:** the player top bar, metadata widgets, playlist properties, subtitles series preset, update card and extensions dialog no longer parse HTML from outside names, so a crafted name cannot change the display or make the app request an image address.
 - **About shows its version line again on Windows** ("Version … · based on VLC …"): it was empty since 0.9.8.
 - **The step shown for a run of jumps is kept within the media it is pressed in:** when the first press came right
   as a media opened, before the player knew its time, the next one could show "+20 s" with 10 seconds left, or
