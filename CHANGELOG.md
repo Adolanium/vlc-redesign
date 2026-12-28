@@ -47,6 +47,7 @@ what you see first, with the technical details after. Based on VLC `4.0.0-dev`, 
 
 ### Fixed
 
+- **An HTTP stream's name hides named secrets in its path:** a password or token written as `password=...` in the path is replaced with `*` in the name shown in the window title and sent to subtitle search, as it already was for RTSP streams.
 - **About shows its version line again on Windows** ("Version … · based on VLC …"): it was empty since 0.9.8.
 - **The step shown for a run of jumps is kept within the media it is pressed in:** when the first press came right
   as a media opened, before the player knew its time, the next one could show "+20 s" with 10 seconds left, or
