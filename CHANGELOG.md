@@ -47,6 +47,7 @@ what you see first, with the technical details after. Based on VLC `4.0.0-dev`, 
 
 ### Fixed
 
+- **Playing a card from Home no longer breaks the library history:** the card starts playback without pushing the removed `player` page; the sidebar highlight, Back/Esc and the page restored after an update stay correct, and touch double-tap on audio and non-embedded video opens the player view again.
 - **About shows its version line again on Windows** ("Version … · based on VLC …"): it was empty since 0.9.8.
 - **The step shown for a run of jumps is kept within the media it is pressed in:** when the first press came right
   as a media opened, before the player knew its time, the next one could show "+20 s" with 10 seconds left, or
